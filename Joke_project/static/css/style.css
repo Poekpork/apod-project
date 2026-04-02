@@ -1,0 +1,124 @@
+.Bob {
+    text-align: center;
+}
+
+.search{
+    border: 2px solid yellow;
+    padding: 8px;
+    border-radius: 10px;
+    color: black;
+    text-decoration: none;
+    background-color: lightyellow;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.jokes-body{
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-family: monospace;
+}
+
+.background{
+    background-color: lightblue;
+    border: 10px seablue;
+    border-radius: 10px;
+    gap: 5px;
+}
+
+.button-small {
+    border: 2px solid orange;
+    padding: 8px;
+    border-radius: 10px;
+    color: black;
+    text-decoration: none;
+    background-color: lightyellow;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    font-family: monospace;
+}
+
+.favorites-list {
+    background-color: #e7f3ff;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+    text-align: center;
+    font-size: 20;
+    border-left: 20px solid #4CAF50;
+    border-right: 20px solid #4CAF50;
+
+}
+
+.message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 12px;
+    border-radius: 5px;
+    margin: 10px 0;
+    text-align: center;
+    border-right: 20px solid #4CAF50;
+}
+
+.favorite-item {
+    background-color: #e7f3ff;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border-left: 10px solid #4CAF50;
+    border-right: 10px solid #4CAF50;
+}
+
+.button {
+    border: 2px solid orange;
+    padding: 10px;
+    border-radius: 10px;
+    color: black;
+    text-decoration: none;
+    background-color: lightyellow;
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-family: monospace;
+}
+
+.button:hover {
+    background-color: lightgoldenrodyellow;
+}
+
+.button-section {
+    margin-top: 15px;
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-family: monospace;
+}
+
+.img {
+    border: 2px solid yellow;
+    padding: 10px;
+    border-radius: 10px;
+    color: black;
+    text-decoration: none;
+    background-color: lightgoldenrodyellow;
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-family: monospace;
+}
+

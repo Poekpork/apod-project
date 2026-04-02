@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}">
+
+</head>
+<a class="button-small" href="/">Return to Homepage!</a>
+{% if message %}
+<div class="message">
+    {{ message }}
+</div>
+{% endif %}
+<body class="background">
+    <h2 class="jokes-body">
+        The Jokes Generator!
+    </h2>
+    <div class="jokes-body">
+        {% if current_joke %}
+            {{ current_joke }}
+        {% else %}
+            Click "Get new Joke" to see a new Joke!
+        {% endif %}
+    </div>
+
+    <div class="button-section">
+        {% if current_joke%}
+            <form action="/save-joke" method="post" class="button-section">
+                <input type="hidden" name="joke_text" value="{{ current_joke }}">
+                <button type="submit" class="button-small">Save to Favorites!</button>
+            </form>
+        {% endif %}
+        <a class="button" href="/Jokes">Get New Joke!</a>
+    </div>
+    <div>
+        <h2>Search for Jokes</h2>
+        <form action="/search" method="post">
+            <input class="search" type="text" name="search_word" placeholder="Enter a word NOW">
+            <button class="button-small" type="submit">Search!</button>
+        </form>
+        {% if search_result %}
+        <div class="favorites-list">
+            <h3>Search results:</h3>
+            {% for joke in search_result %}
+            <div class="favorites-item">
+                {{ joke.summary() }}
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+    <div>
+        <p class="favorite-item">You have {{ favorites|length }} favorite jokes!</p>
+        <h2 class="jokes-body">My Favorite Jokes</h2>
+        <div class="favorites-list">
+            {% if favorites %}
+                {% for joke in favorites %}
+                    <div class="favorites-item">
+                        {{ joke.summary() }}
+                    </div>
+                {% endfor %}
+            {% else %}
+                <p>No favorite jokes yet. Save some from above!</p>
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>
